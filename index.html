@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dress Up Outfit Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Outfit Builder</h1>
+      <p class="sub">Pick a top + bottom and save outfit ideas.</p>
+
+      <section class="preview" aria-label="Outfit preview">
+        <div class="layer top-layer">
+          <img id="topImage" alt="Selected top" />
+        </div>
+        <div class="layer bottom-layer">
+          <img id="bottomImage" alt="Selected bottom" />
+        </div>
+      </section>
+
+      <section class="pickers">
+        <div class="picker-card">
+          <h2>Tops</h2>
+          <div class="controls">
+            <button id="topPrev" type="button">◀</button>
+            <span id="topName"></span>
+            <button id="topNext" type="button">▶</button>
+          </div>
+        </div>
+
+        <div class="picker-card">
+          <h2>Bottoms</h2>
+          <div class="controls">
+            <button id="bottomPrev" type="button">◀</button>
+            <span id="bottomName"></span>
+            <button id="bottomNext" type="button">▶</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="saveOutfit" type="button">Save this outfit</button>
+        <button id="clearOutfits" type="button" class="secondary">Clear saved</button>
+      </section>
+
+      <section>
+        <h2>Saved outfits</h2>
+        <ul id="savedList" class="saved-list"></ul>
+      </section>
+
+      <section class="notes">
+        <h3>How to add your images</h3>
+        <ol>
+          <li>Put top images in <code>assets/tops/</code> and bottoms in <code>assets/bottoms/</code>.</li>
+          <li>Open <code>app.js</code> and replace the sample file names in <code>tops</code> and <code>bottoms</code>.</li>
+        </ol>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

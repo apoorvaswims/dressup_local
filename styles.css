@@ -1,0 +1,115 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f8f8f8;
+  color: #111;
+}
+
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0 0 0.75rem;
+}
+
+.sub {
+  color: #555;
+}
+
+.preview {
+  position: relative;
+  width: min(90vw, 360px);
+  height: 480px;
+  border: 1px solid #ddd;
+  background: #fff;
+  margin: 1.25rem 0;
+  overflow: hidden;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.layer img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.pickers {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.picker-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+button {
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #111;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f1f1f1;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.secondary {
+  color: #666;
+}
+
+.saved-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.saved-list li {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0.5rem 0.75rem;
+}
+
+.notes {
+  margin-top: 1rem;
+  color: #444;
+}
+
+code {
+  background: #eee;
+  padding: 0.1rem 0.3rem;
+}
